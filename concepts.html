@@ -38,6 +38,20 @@
             HTTPS is an extension of HTTP that encrypts traffic using TLS/SSL to protect data privacy and integrity between the client and server.
             That's why HTTPS is widely used for secure communication on the web, especially for sensitive transactions like online banking and e-commerce.
         </p>
+        <p>
+            Because an HTML page usually links to stylesheets, scripts, and images, opening a brand-new connection for every file adds delay to the loading process.
+            HTTP/1.1 introduced persistent connections, which allow multiple requests and responses to be sent over a single connection, 
+            reducing the overhead of establishing new connections for each resource.
+        </p>
+        <p>
+            To reduce latency on modern sites, HTTP/2 introduced binary framing, header compression, and multiplexing so multiple resources can travel 
+            concurrently over a single connection. HTTP/3 builds on this by using QUIC, which is a transport protocol that uses UDP instead of TCP, 
+            further improving performance and reducing latency.
+        </p>
+        <p>
+            HTTP is a stateless protocol, meaning that each request is independent and does not retain any information about previous requests. 
+            To maintain stateful interactions, web developers often use cookies, sessions, or tokens to store user-specific data across multiple requests.
+        </p>
         <p><a class="button" href="index.html">Back to Home</a></p>
 	</main>
 </body>

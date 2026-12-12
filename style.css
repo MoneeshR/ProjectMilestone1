@@ -10,11 +10,13 @@ body {
     background: linear-gradient(180deg, #f3f7ff 0%, #eef4fb 100%);
     color: #1f2937;
     line-height: 1.6;
+    overflow-wrap: anywhere;
 }
 
 /* The main content container is centered and styled like a card so the page feels organized and visually distinct from the background. */
 main {
     max-width: 900px;
+    width: calc(100% - 48px);
     margin: 48px auto;
     padding: 32px 40px;
     background: #ffffff;
@@ -54,6 +56,7 @@ nav li {
 nav a,
 .button {
     display: inline-block;
+    min-height: 44px;
     padding: 10px 18px;
     border-radius: 10px;
     background: #2563eb;
@@ -133,7 +136,9 @@ strong {
 
 .quiz-text-input {
     display: block;
-    width: min(100%, 420px);
+    width: 100%;
+    max-width: 420px;
+    min-height: 44px;
     margin-top: 6px;
     padding: 10px 12px;
     border: 1px solid #9ca3af;
@@ -160,6 +165,7 @@ strong {
     border: 0;
     cursor: pointer;
     font: inherit;
+    min-height: 44px;
 }
 
 .button-secondary {
@@ -183,11 +189,9 @@ strong {
 }
 
 .quiz-results {
-    display: none;
-}
-
-.quiz-results.show {
-    display: block;
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 2px solid #dfe7f5;
 }
 
 .quiz-results h2 {
@@ -221,11 +225,38 @@ strong {
     margin-top: 28px;
 }
 
-/* This media query stacks the navigation vertically on smaller screens so the site stays readable and user-friendly on mobile devices. */
+/* Tablet layout: use narrower margins and keep the navigation comfortably spaced as the viewport shrinks. */
+@media (max-width: 800px) {
+    main {
+        width: calc(100% - 40px);
+        margin: 32px auto;
+        padding: 28px 30px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    .quiz-question {
+        padding: 18px;
+    }
+
+    .quiz-timer {
+        position: static;
+    }
+}
+
+/* Phone layout: stack navigation and quiz actions, and reduce page padding to preserve room for content. */
 @media (max-width: 600px) {
     main {
-        margin: 24px 16px;
+        width: calc(100% - 32px);
+        margin: 20px auto;
         padding: 24px 20px;
+        border-radius: 12px;
     }
 
     h1 {
@@ -243,10 +274,65 @@ strong {
     }
 
     .quiz-timer {
-        position: static;
-        margin-left: 0;
+        margin: 0 0 20px;
     }
 
+    .quiz-question {
+        padding: 16px;
+    }
+
+    .quiz-option {
+        width: 100%;
+        min-height: 44px;
+        align-items: center;
+        padding: 8px 4px;
+    }
+
+    .quiz-option input {
+        width: 18px;
+        height: 18px;
+        flex: 0 0 18px;
+        margin: 0;
+    }
+
+    .quiz-actions {
+        flex-direction: column;
+    }
+
+    .quiz-actions button {
+        width: 100%;
+    }
+
+    #question-results {
+        padding-left: 22px;
+    }
+
+
+/* Very narrow phones need slightly tighter spacing and smaller headings. */
+@media (max-width: 380px) {
+    main {
+        width: calc(100% - 20px);
+        padding: 20px 14px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .quiz-question {
+        padding: 14px 12px;
+    }
+}
+
+/* Avoid motion effects for visitors who request reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
     .quiz-question {
         padding: 16px;
     }
