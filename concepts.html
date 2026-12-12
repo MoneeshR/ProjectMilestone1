@@ -28,45 +28,23 @@
             </details>
         </nav>
 		<h1>Concepts of HTTP</h1>
-		<p>
-            HTTP is a client-server protocol that is used to fetch resources like 
-            HTML documents, images, videos, and scripts and is considered the foundation of the world wide web.
-        </p>
-        <p>
-            HTTP operates under a client-server architecture, where the client (usually a web browser) sends a request to the server, 
-            and the server responds with the requested resource.
-        </p>
-        <p>
-            HTTP was founded by Tim Berners-Lee who wrote a proposal to build a hypertext system over the internet.
-            It was initially called MESH, but was later renamed to the World Wide Web when it was implemented in 1990
-        </p>
-        <p>
-            In HTTP, there are three-digit numeric codes that are returned by the server to indicate the status of the request.
-            For example, 2xx indicated success (200 OK), 3xx indicates redirection (301 Moved Permanently), 4xx indicates client
-            errors (404 Not Found), and 5xx indicates server errors (500 Internal Server Error).
-        </p>
-        <p>
-            Some of the most commonly used methods in HTTP include GET (retrieve data), 
-            POST (send/create data), PUT (update/replace data), and DELETE (remove data).
-        </p>
-        <p>
-            HTTPS is an extension of HTTP that encrypts traffic using TLS/SSL to protect data privacy and integrity between the client and server.
-            That's why HTTPS is widely used for secure communication on the web, especially for sensitive transactions like online banking and e-commerce.
-        </p>
-        <p>
-            Because an HTML page usually links to stylesheets, scripts, and images, opening a brand-new connection for every file adds delay to the loading process.
-            HTTP/1.1 introduced persistent connections, which allow multiple requests and responses to be sent over a single connection, 
-            reducing the overhead of establishing new connections for each resource.
-        </p>
-        <p>
-            To reduce latency on modern sites, HTTP/2 introduced binary framing, header compression, and multiplexing so multiple resources can travel 
-            concurrently over a single connection. HTTP/3 builds on this by using QUIC, which is a transport protocol that uses UDP instead of TCP, 
-            further improving performance and reducing latency.
-        </p>
-        <p>
-            HTTP is a stateless protocol, meaning that each request is independent and does not retain any information about previous requests. 
-            To maintain stateful interactions, web developers often use cookies, sessions, or tokens to store user-specific data across multiple requests.
-        </p>
+		<ul class="content-list">
+			<li>HTTP is a client-server protocol that is used to fetch resources like HTML documents, images, videos, and scripts and is considered the foundation of the world wide web.</li>
+			<li>HTTP operates under a client-server architecture, where the client (usually a web browser) sends a request to the server, and the server responds with the requested resource.</li>
+			<li>HTTP was founded by Tim Berners-Lee who wrote a proposal to build a hypertext system over the internet. It was initially called MESH, 
+                but was later renamed to the World Wide Web when it was implemented in 1990.</li>
+			<li>In HTTP, there are three-digit numeric codes that are returned by the server to indicate the status of the request. For example, 2xx indicated success (200 OK), 3xx indicates redirection (301 Moved Permanently), 
+                4xx indicates client errors (404 Not Found), and 5xx indicates server errors (500 Internal Server Error).</li>
+			<li>Some of the most commonly used methods in HTTP include GET (retrieve data), POST (send/create data), PUT (update/replace data), and DELETE (remove data).</li>
+			<li>HTTPS is an extension of HTTP that encrypts traffic using TLS/SSL to protect data privacy and integrity between the client and server. That's why HTTPS is 
+                widely used for secure communication on the web, especially for sensitive transactions like online banking and e-commerce.</li>
+			<li>Because an HTML page usually links to stylesheets, scripts, and images, opening a brand-new connection for every file adds delay to the loading process. 
+                HTTP/1.1 introduced persistent connections, which allow multiple requests and responses to be sent over a single connection, reducing the overhead of establishing new connections for each resource.</li>
+			<li>To reduce latency on modern sites, HTTP/2 introduced binary framing, header compression, and multiplexing so multiple resources can travel concurrently over a single connection. HTTP/3 builds on this by using QUIC, 
+                which is a transport protocol that uses UDP instead of TCP, further improving performance and reducing latency.</li>
+			<li>HTTP is a stateless protocol, meaning that each request is independent and does not retain any information about previous requests. To maintain stateful interactions, web developers often use cookies, sessions, 
+                or tokens to store user-specific data across multiple requests.</li>
+		</ul>
         <p><a class="button" href="index.html">Back to Home</a></p>
         <img class="page-illustration" src="images/HTTP_Concepts.webp" alt="Diagram comparing HTTP/2 and HTTP/3 protocol layers">
     </main>

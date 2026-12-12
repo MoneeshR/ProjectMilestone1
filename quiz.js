@@ -184,10 +184,8 @@ form.addEventListener("submit", (event) => {
 	finishQuiz();
 });
 
-// Event listener for form reset (Retake quiz).
-form.addEventListener("reset", (event) => {
-	event.preventDefault(); // Added back to prevent default page reload behavior
-	form.reset();
+// Clear the results and restart the clock when the browser resets the form.
+form.addEventListener("reset", () => {
 	form.querySelectorAll("input").forEach((input) => {
 		input.disabled = false;
 	});

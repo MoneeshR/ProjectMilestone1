@@ -27,20 +27,12 @@
         </nav>
 		<h1>Life cycle of HTTP</h1>
         <img class="page-illustration" src="images/HTTP-Lifecycle.gif" alt="Diagram showing HTTP requests from a client to a server and responses back to the client">
-        <p>
-            1. The client opens a TCP connection (or QUIC association) to the server to initiate communication.
-        </p>
-        <p> 
-            2. The client then sends an HTTP request to the server, which includes a method (like GET or POST), 
-            the requested resource's URL, and any necessary headers.
-        </p>
-        <p>
-            3. The server parses the request line and headers, processes the resource, and crafts a response message.
-            The structure of the response includes a status line, headers, and the requested resource's body.
-        </p>
-        <p>
-            4. After those proecesses finish, the server sends the response back to the client over the established connection.
-        </p>
+        <ul class="content-list">
+            <li>The client opens a TCP connection (or QUIC association) to the server to initiate communication.</li>
+            <li>The client then sends an HTTP request to the server, which includes a method (like GET or POST), the requested resource's URL, and any necessary headers.</li>
+            <li>The server parses the request line and headers, processes the resource, and crafts a response message. The structure of the response includes a status line, headers, and the requested resource's body.</li>
+            <li>After those processes finish, the server sends the response back to the client over the established connection.</li>
+        </ul>
         <p><a class="button" href="index.html">Back to Home</a></p>
 	</main>
 </body>

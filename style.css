@@ -93,6 +93,18 @@ p {
     font-size: 1rem;
 }
 
+/* Give the article bullet lists clear spacing and readable line lengths. */
+.content-list {
+    margin: 0 0 24px;
+    padding-left: 24px;
+}
+
+.content-list li {
+    margin-bottom: 12px;
+    padding-left: 4px;
+    color: var(--color-muted);
+}
+
 /* Arrange the site menu in a wrapping row on larger screens. */
 nav ul {
     list-style: none;
